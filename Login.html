@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Teacher App Login</title>
+  <link rel="stylesheet" href="login.css" /> <!-- Optional -->
+</head>
+<body>
+  <div id="login-container">
+    <h2>Enter Password</h2>
+    <input type="password" id="passwordInput" placeholder="Password" />
+    <button onclick="checkPassword()">Enter</button>
+    <p id="error-message" style="color: red;"></p>
+  </div>
+
+  <div id="app-container" style="display: none;">
+    <h2>Welcome to the Teacher App</h2>
+    <!-- App content goes here -->
+    <p>This is a protected area for teachers only.</p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
